@@ -122,10 +122,8 @@ Performance values should be associated with their corresponding experiment and 
 
 The planned hardware prototype includes:
 
-- Raspberry Pi Pico
-- Flex sensors
-- IMU sensor
-- Force sensor
+- ESP32 (microcontroller)
+- Servo motor SG90
 - Supporting electronic components
 
 The hardware component list represents the prototype setup and planned integration. The sensor-based system should not be described as fully integrated unless demonstrated.
